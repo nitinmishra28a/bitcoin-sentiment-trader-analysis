@@ -14,7 +14,6 @@ The objective of this analysis is to understand how market sentiment impacts:
 
 The project combines exploratory data analysis, statistical testing, and business insights to uncover meaningful behavioral trends in cryptocurrency trading markets.
 
----
 
 # Objective
 
@@ -27,7 +26,6 @@ This analysis aims to:
 * Identify behavioral patterns in trader decision-making
 * Generate actionable insights for smarter trading strategies and risk management
 
----
 
 # Datasets Used
 
@@ -50,7 +48,6 @@ This dataset contains daily Bitcoin market sentiment information.
 * Greed
 * Extreme Greed
 
----
 
 ## 2. Hyperliquid Historical Trader Dataset
 
@@ -71,7 +68,6 @@ This dataset contains historical cryptocurrency trading activity.
 
 The dataset contains approximately 211,000+ trading records.
 
----
 
 # Technologies Used
 
@@ -82,8 +78,6 @@ The dataset contains approximately 211,000+ trading records.
 * Seaborn
 * SciPy
 * Jupyter Notebook
-
----
 
 # Project Workflow
 
@@ -99,8 +93,6 @@ The project was completed using the following workflow:
 8. Visualization
 9. Business Insights & Recommendations
 
----
-
 # Data Cleaning & Preprocessing
 
 The following preprocessing steps were performed:
@@ -113,7 +105,6 @@ The following preprocessing steps were performed:
 * Converted numerical columns into appropriate datatypes
 * Merged sentiment and trading datasets using date information
 
----
 
 # Feature Engineering
 
@@ -133,7 +124,6 @@ These features helped analyze:
 * Risk-taking patterns
 * Profitability distribution
 
----
 
 # Exploratory Data Analysis
 
@@ -150,7 +140,6 @@ The following analyses were performed:
 * Correlation Heatmaps
 * PnL Distribution Analysis
 
----
 
 # Statistical Analysis
 
@@ -165,7 +154,6 @@ The results suggest that while differences in profitability exist across market 
 
 However, visual analysis and trading behavior patterns still indicate that market sentiment influences trader activity and profitability.
 
----
 
 # Key Insights
 
@@ -189,7 +177,6 @@ Fear periods showed increased buying activity, while Extreme Greed showed increa
 
 Large trade sizes generally showed higher profitability compared to smaller trades.
 
----
 
 # Key Visualizations
 
@@ -197,25 +184,21 @@ Large trade sizes generally showed higher profitability compared to smaller trad
 
 ![PnL by Sentiment](outputs/charts/pnl_by_sentiment.png)
 
----
 
 ## Win Rate by Market Sentiment
 
 ![Win Rate](outputs/charts/win_rate.png)
 
----
 
 ## Total Trade Volume by Sentiment
 
 ![Trade Volume](outputs/charts/trade_volume.png)
 
----
 
 ## Buy vs Sell Activity by Sentiment
 
 ![Buy vs Sell](outputs/charts/buy_vs_sell.png)
 
----
 
 ## Correlation Heatmap
 
@@ -235,7 +218,6 @@ Based on the analysis, the following recommendations are suggested:
 
 5. Sentiment-aware trading systems may improve overall trading decision-making and risk management.
 
----
 
 # Conclusion
 
@@ -252,7 +234,6 @@ Bullish market conditions were associated with stronger profitability and trader
 
 The findings highlight the importance of sentiment-aware analysis in cryptocurrency trading and risk management.
 
----
 
 # Project Structure
 
@@ -272,8 +253,6 @@ bitcoin_sentiment_analysis/
 ├── README.md
 ├── requirements.txt
 ```
-
----
 
 # How to Run the Project
 
